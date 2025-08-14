@@ -1,0 +1,8 @@
+ssh -i C:\Users\cac25292\Downloads\poc-vol-attach.pem ec2-user@ec2-18-180-157-208.ap-northeast-1.compute.amazonaws.com
+
+
+PC login
+cac25292/025292$haogu
+
+bitlocker ecplus@1
+
